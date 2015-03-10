@@ -3,17 +3,20 @@ Get the ***climada*** core module from GitHub<sup>1</sup>, i.e. go to https://gi
 and either just click on the *Download ZIP* button or on *Clone in Desktop*.
 
 
-  • Enter *startup* in the MATLAB Command Window and press Enter (or Return). This initializes ***climada***, sets some variables (e.g. the location of the data folder<sup>3</sup>) and detects any ***climada_additional*** modules<sup>4</sup>. 
+  â€¢ Enter *startup* in the MATLAB Command Window and press Enter (or Return). This initializes ***climada***, sets some variables (e.g. the location of the data folder<sup>3</sup>) and detects any ***climada_additional*** modules<sup>4</sup>. 
   
-  • It’s ok if there are no further modules shown, as long as *… done* appears.
+  â€¢ Itâ€™s ok if there are no further modules shown, as long as *â€¦ done* appears.
   
-• Start by just invoking the climada demonstration by entering *climada_demo*
+â€¢ Start by just invoking the climada demonstration by entering *climada_demo*
 in the MATLAB Command Window<sup>5</sup>, which is also the best way to test
-whether ***climada*** works properly – play with the sliders.
+whether ***climada*** works properly â€“ play with the sliders.
 
-[[images/climada_demo_1.png]]
+[![climada demo](images/climada_demo_1.png)](images/climada_demo_1.png)
+<br>
 [[images/climada_demo_2.png]]
+<br>
 [[images/climada_demo_3.png]]
+<br>
 [[images/climada_demo_4.png]]
 
 <br>
@@ -36,7 +39,7 @@ sources all modules' code upon startup.
 
 <sup>3</sup> Usually the folder you downloaded or cloned to from GitHub.
 
-<sup>4</sup> The global variable *climada_global* (a struct) contains all these variables. See the code climada_init_vars.m which sets all these variables. Make sure you never issue a *clear all* command, as this would also delete *climada_global* and hence climada would not find it’s stuff any more.
+<sup>4</sup> The global variable *climada_global* (a struct) contains all these variables. See the code climada_init_vars.m which sets all these variables. Make sure you never issue a *clear all* command, as this would also delete *climada_global* and hence climada would not find itâ€™s stuff any more.
 
 <sup>5</sup> A *climada_additional module* extends the functionality of climada and allows users to further develop climada without risking to change the core code. See further below for some examples of modules.
 
