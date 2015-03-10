@@ -11,15 +11,21 @@ and either just click on the *Download ZIP* button or on *Clone in Desktop*.
 in the MATLAB Command Window<sup>5</sup>, which is also the best way to test
 whether ***climada*** works properly – play with the sliders.
 
-[![climada demo](images/climada_demo_1.png)](images/climada_demo_1.png)
 <br>
+[[images/climada_demo_1.png]]
+<br>
+
 [[images/climada_demo_2.png]]
 <br>
+
 [[images/climada_demo_3.png]]
 <br>
+
 [[images/climada_demo_4.png]]
 
+
 <br>
+
 While the standard climada setup contains the data folder within climada, one can
 also create a folder named climada_data parallel to climada to allow for core climada
 data NOT being synched (only the folder ../climada/data within core climada gets
