@@ -1,4 +1,4 @@
-####The probabilistic model behind the ECA methodology step 2
+#####The probabilistic model behind the ECA methodology step 2
 
  - Hypothetical portfolio containing 1'000 assets (buildings). We assume that the risk assessment tool only contains 12 potential events over a projected period of 200 years. 
  - The hazard module generates the expected intensity (VII) for event no.1 at asset no.1. 
@@ -14,6 +14,7 @@ Source of concept: [Swiss Re, Natural catastrophes and reinsurance](http://media
 <br>
 
 
+#####Example: Hurricane Sidr affects Bangladesh
 [![Sidr](images/Sidr_screenshot.png)](https://vimeo.com/121761137)
 Hurricane Sidr affects Bangladesh, modelled with the open source natural catastrophe model ***climada***. ***climada*** (climate adaptation) is the tool to conduct the Economics of Climate Adaptation (ECA) methodology. 
 
