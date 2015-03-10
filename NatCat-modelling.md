@@ -6,11 +6,12 @@
  - Above steps are performed on all 1'000 assets in the portfolio. The sum of all damages produces the total damage from event no.1, i.e. event damage no1. 
  - All above steps are then repeated for the other (11) events in the event set. 
  - Upon completion of all these stages in the modeling process, a list of all event damage is
-   produced, upon which damage statistics can be derived (average damage, max damage…).
+   produced, upon which damage statistics can be derived (average damage, max damageâ€¦).
 [[images/natcat_modelling.png]]
 Source of concept: [Swiss Re, Natural catastrophes and reinsurance](http://media.swissre.com/documents/Nat_Cat_reins_en.pdf)
 
+<br>
 
-[[images/Sidr_screenshot.png]](https://vimeo.com/121761137)
+[![Sidr](images/Sidr_screenshot.png)](https://vimeo.com/121761137)
 Hurricane Sidr affects Bangladesh, modelled with the open source natural catastrophe model ***climada***. ***climada*** (climate adaptation) is the tool to conduct the Economics of Climate Adaptation (ECA) methodology. 
 
