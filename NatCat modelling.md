@@ -10,3 +10,7 @@
 [[images/natcat_modelling.png]]
 Source of concept: [Swiss Re, Natural catastrophes and reinsurance](http://media.swissre.com/documents/Nat_Cat_reins_en.pdf)
 
+
+[[images/Sidr_screenshot.png]](https://vimeo.com/121761137)
+Hurricane Sidr affects Bangladesh, modelled with the open source natural catastrophe model ***climada***. ***climada*** (climate adaptation) is the tool to conduct the Economics of Climate Adaptation (ECA) methodology. 
+
