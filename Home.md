@@ -6,7 +6,7 @@
   * Assets  (i.e. geographical distribution of people, houses, activities, public infrastructure)
   * Damage functions  (relating impact to economic consequence)
   * Hazards  (currently implemented are: tropical cyclones, storm surge, torrential rain, earthquake and volcano on a global yet local (1km) resolution, plus winter storm in Europe)
-  * Adaptation measures  (i.e. improved building codes, seawall, sandbags, reefs, mangroves)
+  * Adaptation measures  (i.e. improved building codes, seawall, sandbags, reefs, mangroves).
 
 * _**climada**_ is running in [MATLAB®](http://www.mathworks.com/products/matlab/), which is a numerical computing environment, and [GNU OCTAVE](https://www.gnu.org/software/octave/), the open source alternative.
 
@@ -15,7 +15,7 @@
 <br />
 <br />
 
-####What is the Economics of Climate Adaptation (ECA) Methodology?
+####What is the **_Economics of Climate Adaptation (ECA) Methodology**_?
 
 * _**ECA**_ enables climate-resilient development for cities, regions and countries.
 * _**ECA**_ seeks to answer the following questions of national and local decision-makers
