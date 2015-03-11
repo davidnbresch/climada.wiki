@@ -15,7 +15,7 @@
 <br />
 <br />
 
-####What is the **_Economics of Climate Adaptation (ECA) Methodology**_?
+####What is the _**Economics of Climate Adaptation (ECA) Methodology**_?
 
 * _**ECA**_ enables climate-resilient development for cities, regions and countries.
 * _**ECA**_ seeks to answer the following questions of national and local decision-makers
