@@ -1,5 +1,4 @@
 ####What is _**climada**_?
-
 * _**climada**_ stands for **_clim_**ate  **_ada_**ptation and is a probabilistic natural catastrophe damage model, that also calculates averted damage (benefit) thanks to adaptation measures of any kind (from grey to green infrastructure, behavioural, etc.).
 
 * _**climada**_ is based on four elements
@@ -16,17 +15,14 @@
 <br />
 
 ####What is the _**Economics of Climate Adaptation (ECA) Methodology**_?
-
 * _**ECA**_ enables climate-resilient development for cities, regions and countries.
 * _**ECA**_ seeks to answer the following questions of national and local decision-makers
   * What is the potential climate-related loss to the economies and societies over the coming decades?
   * How much of that loss can we avert, with what measures?
   * What investments will be required to fund those measures and will the benefits of that investment outweigh the costs?
-
 * _**ECA**_ provides the facts and methods necessary to design and execute a climate adaptation strategy that
   * identifies action to minimize climate impacts at the lowest cost to society and
   * allows to integrate adaptation with economic development and sustainable growth.
-
 * _**ECA**_ consists of five essential steps
 
 [[images/ECA_steps.png]]
@@ -34,8 +30,11 @@
 Source (and detailed methodology): ECA Working Group
 See  [Shaping climate-resilient development, a framework for decision-making, page 122ff](http://media.swissre.com/documents/rethinking_shaping_climate_resilent_development_en.pdf#page=122)</sup>
 
+<br />
 
-
+####Next steps
+Are you ready to start adapting? [Get started!](Getting-started)  
+Read more on [natural catastrophe modelling](NatCat-modelling).
 
   
  
