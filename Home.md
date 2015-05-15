@@ -2,9 +2,9 @@
 * _**climada**_ stands for **_clim_**ate  **_ada_**ptation and is a probabilistic natural catastrophe damage model, that also calculates averted damage (benefit) thanks to adaptation measures of any kind (from grey to green infrastructure, behavioural, etc.).
 
 * _**climada**_ is based on four elements
-  * Assets  (i.e. geographical distribution of people, houses, activities, public infrastructure)
-  * Damage functions  (relating impact to economic consequence)
-  * Hazards  (currently implemented are: tropical cyclones, storm surge, torrential rain, earthquake and volcano on a global yet local (1km) resolution, plus winter storm in Europe)
+  * Assets  (i.e. geographical distribution of people, houses, activities, public infrastructure, ...)
+  * Damage functions  (relating impact to economic consequence - or any other pertinent metric, like people affected)
+  * Hazards  (currently implemented are: tropical cyclones, storm surge, torrential rain, earthquake, volcano and meteorites on a global yet local (1km) resolution, plus winter storm in Europe and flood and mudslides in experimental stage)
   * Adaptation measures  (i.e. improved building codes, seawall, sandbags, reefs, mangroves).
 
 * _**climada**_ is running in [MATLAB®](http://www.mathworks.com/products/matlab/), which is a numerical computing environment, and [GNU OCTAVE](https://www.gnu.org/software/octave/), the open source alternative.
