@@ -1,4 +1,4 @@
-_**climada result viewer**_ is a simple GUI (graphical user interface) to plot assets, damage and benefits on a map. This is a nice way of visualizing input (asset value) and output (damage and benefit) from _climada_.
+_**climada viewer**_ is a simple GUI (graphical user interface) to plot assets, damage and benefits on a map. This is a nice way of visualizing input (asset value) and output (damage and benefit) from _climada_.
 
 
 1. Run climada: type _**startup**_ in the command window
