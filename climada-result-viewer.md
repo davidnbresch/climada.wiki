@@ -1,9 +1,9 @@
 _**climada result viewer**_ is a simple GUI (graphical user interface) to plot assets, damage and benefits on a map. This is a nice way of visualizing input (asset value) and output (damage and benefit) from _climada_.
 
 
-1. Run climada: type _startup _in the command window
-2. Start the viewer: type _climada_viewer_ in the command window
-3. Push the button "Load measures impact file" on the top right and select a file. For Barisal, select "measures_impact_2014_2030_scenario_1.mat".
+1. Run climada: type _**startup**_ in the command window
+2. Start the viewer: type _**climada_viewer**_ in the command window
+3. Push the button "_Load measures impact file_" on the top right and select a file. For Barisal, select "_measures_impact_2014_2030_2050_scenario_1.mat_".
 
 ![climada viewer](https://raw.githubusercontent.com/wiki/davidnbresch/climada/images/climada_viewer.png)
 
