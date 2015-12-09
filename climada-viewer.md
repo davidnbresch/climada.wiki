@@ -9,16 +9,19 @@ _**climada result viewer**_ is a simple GUI (graphical user interface) to plot a
 
 
 
-
+<br>
 Agriculture in Barisal faces flood and cyclone damage mostly in the western part of the city. Damage adds up to BDT 124.3 million per year in 2030.
 ![Damage to agriculture in Barisal, Bangladesh](https://raw.githubusercontent.com/wiki/davidnbresch/climada/images/barisal_agriculture_damage.png)
  
 
 
-
+<br>
 Juphri houses in Barisal are located closely to the Kirthonkola river and to Khals, which makes theses houses especially exposed to floods. Thanks to a package of measures (final package) BDT 4.4 million of damage can be avoided every year. Especially the Juphri houses in the North West can be effectively protected. 
 ![Benefit for Juphri houses in Barisal thanks to the final package of measures](https://raw.githubusercontent.com/wiki/davidnbresch/climada/images/barisal_juphri_benefit.png)
  
+<br>
+The total climate risk in Barisal increases from today BDT 0.76 billion to 10.14 billion in 2050. With the total climate risk, we quantify today's weather and climate risks, the increase of populations and assets at risk due to economic development, plus the additional risk posed by climate change. You can produce this figure for any selection of perils and categories.
+![Total climate risk in Barisal due to floods and cyclones](https://raw.githubusercontent.com/wiki/davidnbresch/climada/images/barisal_waterfall.png)
 
 
 
