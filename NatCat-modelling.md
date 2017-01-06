@@ -15,8 +15,12 @@
 
 ####Example: Hurricane Sidr affects Bangladesh
 [![Sidr](images/Sidr_screenshot.png)](https://vimeo.com/156097760)
-Hurricane Sidr affects Bangladesh, modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation) is the tool to conduct the Economics of Climate Adaptation (ECA) methodology. 
+Hurricane Sidr affects Bangladesh, modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation) is the tool to conduct the Economics of Climate Adaptation (ECA) methodology. Assets coloured green to blue, tropical cyclone windspeed grey to red, resulting simulated damage orange to red. 
 
+####Example: Hurricane Andrew affects Florida
+[![Andrew](images/Andrew_screenshot.png)](https://vimeo.com/198387839)
+Tropical cyclone Andrew (1992) hitting Southern tip of Florida. Modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation) is the global, probabilistic and spatially explicit climate impact and adaptation economics model developed by David N. Bresch (usys.ethz.ch/en/people/profile.html?persid=49820). 
+Assets coloured green to blue, tropical cyclone windspeed grey to red, resulting simulated damage orange to red. 
 
 <br>
 ####Next steps 
