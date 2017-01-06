@@ -25,7 +25,7 @@ https://vimeo.com/198387839
 Modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation). 
 Assets coloured green to blue, tropical cyclone windspeed grey to red, resulting simulated damage orange to red. 
 
-####Example: All major tropical cyclones hitting Southern tip of Florida 1909-2009
+####Example: All major tropical cyclones hitting Southern Florida 1909-2009
 [[https://github.com/davidnbresch/climada/blob/master/docs/wiki/TC_Florida_1909_2009.png|alt=tropical cyclones Florida]]
 https://vimeo.com/198395009
 Over time, the peninsula gets covered with damage (cumulative damage shown). Modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation). 
