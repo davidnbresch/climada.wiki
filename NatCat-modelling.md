@@ -15,13 +15,13 @@
 
 ####Example: Cyclone Sidr (2007) hitting Bangladesh
 [[https://github.com/davidnbresch/climada/blob/master/docs/wiki/Sidr_screenshot.png|alt=cyclone Sidr Bangladesh]]
-(https://vimeo.com/198389316)
+https://vimeo.com/198389316
 Modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation). 
 Assets coloured green to blue, tropical cyclone windspeed grey to red, resulting simulated damage orange to red. 
 
 ####Example: Hurricane Andrew (1992) hitting Southern tip of Florida
 [[https://github.com/davidnbresch/climada/blob/master/docs/wiki/Andrew_screenshot.png|alt=hurricane Andrew Florida]]
-(https://vimeo.com/198387839)
+https://vimeo.com/198387839
 Modelled with the open source natural catastrophe model ***climada***. ***climada*** (**_clim_**ate **_ada_**ptation). 
 Assets coloured green to blue, tropical cyclone windspeed grey to red, resulting simulated damage orange to red. 
 
