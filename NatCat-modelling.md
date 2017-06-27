@@ -38,6 +38,10 @@ Assets coloured green to blue, tropical cyclone windspeed grey to red, resulting
 [[https://github.com/davidnbresch/climada/blob/master/docs/wiki/TC_Matthew2016_Florida.png|alt=tropical cyclones Florida]]
 https://vimeo.com/202068551
 
+####Example: Winter storm Lothar hitting Switzerland in 1999
+[[https://github.com/davidnbresch/climada/blob/master/docs/wiki/WS_Lothar_1999_CHE.png|alt=tropical cyclones Florida]]
+https://vimeo.com/223292292
+
 <br>
 ####Next steps 
 Read the [introduction](Home) and find out what climada and ECA is.  
