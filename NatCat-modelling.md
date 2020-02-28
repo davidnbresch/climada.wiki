@@ -1,3 +1,7 @@
+PLEASE USE THE PYTHON VERSION: https://github.com/CLIMADA-project/climada_python
+
+The present MATLAB version of CLIMADA is not supported any more.
+
 ####The probabilistic model behind the ECA methodology step 2
 
  - Hypothetical portfolio containing 1'000 assets (buildings). We assume that the risk assessment tool only contains 12 potential events over a projected period of 200 years. 
