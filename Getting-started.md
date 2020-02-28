@@ -1,4 +1,8 @@
-_**climada**_ consists of a core module and a variety of additional modules. 
+PLEASE USE THE PYTHON VERSION: https://github.com/CLIMADA-project/climada_python
+
+The present MATLAB version of CLIMADA is not supported any more.
+
+_**CLIMADA**_ consists of a core module and a variety of additional modules. 
 * The _**climada**_ core module covers tropical cyclones only. 
 * The _**climada_additional**_ modules include further natural hazards such as 
   * [advanced tropical cyclones](https://github.com/davidnbresch/climada_module_tc_hazard_advanced), 
@@ -10,7 +14,7 @@ _**climada**_ consists of a core module and a variety of additional modules.
 
 
  
-• Get the ***climada*** core module from GitHub<sup>1</sup>, i.e. go to https://github.com/davidnbresch/climada
+• Get the *** CLIMADA*** core module from GitHub<sup>1</sup>, i.e. go to https://github.com/davidnbresch/climada
 and either click on the *Download ZIP* button or on *Clone in Desktop*.
 
 • Enter *startup* in the MATLAB Command Window and press Enter (or Return). This initializes ***climada***, sets some variables (e.g. the location of the data folder<sup>3</sup>) and detects any ***climada_additional*** modules<sup>4</sup>. 
@@ -52,7 +56,7 @@ sources all modules' code upon startup.
 
 
 ####Next steps 
-Read the [introduction](Home) and find out what climada and ECA is.  
+Read the [introduction](Home) and find out what CLIMADA and ECA is.  
 Read more on [natural catastrophe modelling](NatCat-modelling).  
 
 <br>
@@ -60,7 +64,7 @@ Read more on [natural catastrophe modelling](NatCat-modelling).
 
 <sup>1</sup> About GitHub, [recommended reading (especially chapters 1, 2 and 3)](http://git-scm.com/book/en/v2) and [directly to the pdf](https://progit2.s3.amazonaws.com/en/2015-02-21-5277c/progit-en.346.pdf)
 
-<sup>2</sup>  Same procedure in Octave, see also *Notes on Octave* below.
+<sup>2</sup> Same procedure in Octave, see also *Notes on Octave* below.
 
 <sup>3</sup> Usually the folder you downloaded or cloned to from GitHub.
 
@@ -69,6 +73,3 @@ Read more on [natural catastrophe modelling](NatCat-modelling).
 <sup>5</sup> A *climada_additional module* extends the functionality of climada and allows users to further develop climada without risking to change the core code. See further below for some examples of modules.
 
 <sup>6</sup> From now on, just type any command in Courier in the MATAB Command Window, as we will not state this each time again.
-
-
-
